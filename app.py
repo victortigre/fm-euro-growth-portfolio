@@ -33,7 +33,7 @@ COLOURS = ["#257de0", "#f47230", "#00b894", "#f2a600"]   # the four assets (note
 st.markdown(
     """
     <style>
-      .block-container {padding-top: 2rem; max-width: 1150px;}
+      .block-container {padding-top: 4.5rem; max-width: 1150px;}
       h1, h2, h3 {color: #16202b;}
       [data-testid="stMetricValue"] {font-size: 1.45rem;}
       .small {color: #5c6b70; font-size: 0.85rem;}
