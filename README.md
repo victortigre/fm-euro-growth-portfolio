@@ -8,7 +8,7 @@ World** benchmark.
 The app reuses the group notebook's backtest engine (`portfolio.py`), so with its
 default settings it reproduces the prospectus numbers exactly.
 
-**Live app:** _add the Streamlit URL here after deploying_
+**Live app:** https://fm-euro-growth-portfolio.streamlit.app/
 **Repository:** https://github.com/victortigre/fm-euro-growth-portfolio
 **Notebook:** `Data_and_rule_evidence_v7.ipynb` (group submission)
 
