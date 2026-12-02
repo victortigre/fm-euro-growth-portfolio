@@ -1,0 +1,7 @@
+# Pinned to the tested version so Streamlit Cloud behaves identically
+# (avoids the use_container_width deprecation/removal in newer builds).
+streamlit==1.50.0
+yfinance>=0.2.40
+pandas>=2.0,<3
+numpy>=1.24,<3
+plotly>=5.18

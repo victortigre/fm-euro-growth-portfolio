@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Data / outputs (the app pulls data live; nothing is committed)
+*.csv
+*.parquet
+*.png
+
+# OS / editors
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
